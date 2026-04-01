@@ -1,5 +1,7 @@
 # Artisan Upscaler
 
+[GitHub](https://github.com/TheArtisanAI/artisan-upscaler) | [Hugging Face](https://huggingface.co/ArtisanLabs/artisan-upscaler)
+
 4x single-image super-resolution based on [DAT](https://github.com/zhengchen1999/DAT) (Dual Aggregation Transformer), trained on ~4M high-resolution images.
 
 ## Model
@@ -37,7 +39,13 @@ Each strip shows: LR input (left) | Bicubic 4x | **Artisan Upscaler 4x** | Groun
 ## Quick Start
 
 ```bash
-pip install torch torchvision safetensors timm
+pip install torch torchvision safetensors timm huggingface_hub
+```
+
+Download weights from Hugging Face:
+
+```bash
+huggingface-cli download ArtisanLabs/artisan-upscaler weights/artisan_upscaler_bf16.safetensors --local-dir .
 ```
 
 ```python
