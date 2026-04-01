@@ -1,3 +1,15 @@
+---
+license: apache-2.0
+language:
+- en
+tags:
+- image-to-image
+- super-resolution
+- upscaling
+library_name: pytorch
+pipeline_tag: image-to-image
+---
+
 # Artisan Upscaler
 
 [GitHub](https://github.com/TheArtisanAI/artisan-upscaler) | [Hugging Face](https://huggingface.co/ArtisanLabs/artisan-upscaler)
