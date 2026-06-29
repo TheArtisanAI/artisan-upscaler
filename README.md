@@ -34,7 +34,7 @@ Each strip shows: LR input (left) | Bicubic 4x | **Artisan Upscaler 4x** | Groun
 ### Photography
 
 <p>
-<img src="samples/nature_macro.png" width="100%">
+<img src="samples/photo_face.png" width="100%">
 <img src="samples/architecture.png" width="100%">
 <img src="samples/nature_closeup.png" width="100%">
 <img src="samples/text_detail.png" width="100%">
@@ -43,9 +43,8 @@ Each strip shows: LR input (left) | Bicubic 4x | **Artisan Upscaler 4x** | Groun
 ### Art & Portraits
 
 <p>
-<img src="samples/portrait_face.png" width="100%">
-<img src="samples/portrait_fabric.png" width="100%">
 <img src="samples/portrait_classical.png" width="100%">
+<img src="samples/comics.png" width="100%">
 </p>
 
 ## Quick Start
